@@ -22,7 +22,7 @@ export type PlatformGroup = {
   assets: Asset[];
 };
 
-export const VERSION = "1.5.4";
+export const VERSION = "1.5.5";
 
 // GitHub Release this portal links to.
 export const RELEASE_REPO = "ayaka-notes/rustdesk";
